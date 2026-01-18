@@ -1,0 +1,11 @@
+W W W W W W W W W F
+W W W I W W W E15 W W
+W W W E15 I W W W W W
+W I W W W W E13 W I W
+W W W W W W I I W W
+W W I I W W W W I W
+W E15 W W W W E15 W W W
+W W W E13 W I W E15 W W
+W W W I W E14 W W I W
+P W W W W I W W W W
+95
